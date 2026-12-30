@@ -173,3 +173,12 @@ html,body{max-width:100%;overflow-x:clip}
 @media(min-width:1101px){.hero-watermark{left:-48px}}
 @media(min-width:801px) and (prefers-reduced-motion:reduce){.hero-watermark{animation:none!important;opacity:1;transform:translateY(-50%) rotate(180deg)}}
 .little-muslim-showcase{background:radial-gradient(ellipse at 50% 40%,#457d57,#254e36 58%,#173126);color:#f8f2db}
+/* Memorably full-bleed square showcase & iPhone 18 Pro Max phone frames for mobile showcases */
+.memorably-showcase{position:relative;width:100%;height:100%;aspect-ratio:1/1;overflow:hidden;background:#141413}
+.memorably-showcase img,.mobile-showcase .memorably-showcase img{width:100%;height:100%;max-height:none;object-fit:cover;object-position:center}
+.supara-phone{background:linear-gradient(145deg,#4f535a 0%,#1d1f23 22%,#0e0f12 52%,#3d4148 82%,#18191d 100%);border:0;padding:clamp(3px,.38vw,5.5px);border-radius:clamp(13px,1.9vw,26px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.22),inset 0 0 0 2px rgba(0,0,0,.65),0 18px 36px rgba(0,0,0,.65);overflow:visible}
+.supara-phone-2{box-shadow:inset 0 0 0 1px rgba(255,255,255,.28),inset 0 0 0 2px rgba(0,0,0,.7),0 22px 44px rgba(0,0,0,.78)}
+.supara-phone::before{content:"";position:absolute;left:-2px;top:22%;width:2px;height:14%;border-radius:2px 0 0 2px;background:linear-gradient(180deg,#5b5f66,#222428);box-shadow:0 18px 0 #3a3d42}
+.supara-phone::after{content:"";position:absolute;right:-2px;top:28%;width:2px;height:16%;border-radius:0 2px 2px 0;background:linear-gradient(180deg,#5b5f66,#222428)}
+.supara-phone-screen{inset:clamp(3px,.38vw,5.5px);border-radius:clamp(10px,1.55vw,21px);background:#000;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+.supara-phone-screen::after{content:"";position:absolute;top:2.4%;left:50%;transform:translateX(-50%);width:28%;height:3.1%;min-height:4px;border-radius:999px;background:#0a0b0d;box-shadow:0 0 0 1px rgba(255,255,255,.08),inset -4px 0 3px rgba(56,189,248,.16);z-index:3;pointer-events:none}

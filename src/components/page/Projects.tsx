@@ -4,7 +4,7 @@ import ThreecoltsPage from "../../../public/images/threecolt-page.png";
 import MorelShop from "../../../public/images/morel-shop.png";
 import Pygmalion from "../../../public/images/pygmalion.png";
 import CNW from "../../../public/images/cnw.png";
-import Memorably from "../../../public/images/memorably.jpg";
+import Memorably from "../../../public/images/memorably.png";
 
 const projects = [
   {
