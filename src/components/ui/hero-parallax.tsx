@@ -15,6 +15,8 @@ type Product = {
   description?: string;
   link: string;
   thumbnail: string | StaticImageData;
+  technologies?: string[];
+  imageClassName?: string;
 };
 
 const DURATION = 40; // Adjust scroll speed (lower = faster)
@@ -309,18 +311,23 @@ export const ProductCard = ({
           src={product.thumbnail}
           height="1000"
           width="1000"
-          className="object-cover object-left-top absolute h-full w-full inset-0"
+          className={`${product.imageClassName ?? "object-cover object-left-top"} absolute h-full w-full inset-0`}
           alt={product.title}
         />
       </Link>
       <div className="absolute inset-0 h-full w-full opacity-0 group-hover/product:opacity-80 bg-zinc-900 pointer-events-none"></div>
-      <div className="absolute bottom-4 left-4 opacity-0 group-hover/product:opacity-100 text-white">
-        <h2 className="text-sm sm:text-base lg:text-lg font-bold mb-2">
+      <div className="absolute bottom-4 left-4 right-4 opacity-0 group-hover/product:opacity-100 text-white">
+        <h2 className="text-sm sm:text-base lg:text-lg font-bold mb-1.5">
           {product.title}
         </h2>
         {product.description && (
           <p className="text-xs sm:text-sm text-gray-300 line-clamp-3 sm:line-clamp-none">
             {product.description}
+          </p>
+        )}
+        {product.technologies && product.technologies.length > 0 && (
+          <p className="text-[11px] sm:text-xs text-neutral-400 mt-2 font-medium">
+            {product.technologies.join(" · ")}
           </p>
         )}
       </div>
